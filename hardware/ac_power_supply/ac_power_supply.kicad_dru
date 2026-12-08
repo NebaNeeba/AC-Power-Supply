@@ -1,0 +1,15 @@
+(version 1)
+
+# PROVISIONAL ONLY. Recalculate from the accepted safety standard, working
+# voltage, impulse, overvoltage category, pollution degree, material group,
+# altitude, and insulation type before layout release.
+
+(rule "PROVISIONAL hazardous-to-SELV clearance"
+	(condition "((A.hasNetclass('SELV_CONTROL')) && (B.hasNetclass('HAZARDOUS_PRIMARY') || B.hasNetclass('HV_DC_BUS') || B.hasNetclass('ISOLATED_HV') || B.hasNetclass('AC_OUTPUT_POWER'))) || ((B.hasNetclass('SELV_CONTROL')) && (A.hasNetclass('HAZARDOUS_PRIMARY') || A.hasNetclass('HV_DC_BUS') || A.hasNetclass('ISOLATED_HV') || A.hasNetclass('AC_OUTPUT_POWER')))")
+	(constraint clearance (min 8mm))
+)
+
+(rule "PROVISIONAL hazardous-to-SELV creepage"
+	(condition "((A.hasNetclass('SELV_CONTROL')) && (B.hasNetclass('HAZARDOUS_PRIMARY') || B.hasNetclass('HV_DC_BUS') || B.hasNetclass('ISOLATED_HV') || B.hasNetclass('AC_OUTPUT_POWER'))) || ((B.hasNetclass('SELV_CONTROL')) && (A.hasNetclass('HAZARDOUS_PRIMARY') || A.hasNetclass('HV_DC_BUS') || A.hasNetclass('ISOLATED_HV') || A.hasNetclass('AC_OUTPUT_POWER')))")
+	(constraint creepage (min 8mm))
+)

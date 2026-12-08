@@ -1,0 +1,347 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.1,
+        "copper_line_width": 0.25,
+        "copper_text_italic": false,
+        "copper_text_size_h": 1.5,
+        "copper_text_size_v": 1.5,
+        "copper_text_thickness": 0.3,
+        "courtyard_line_width": 0.05,
+        "dimension_precision": 3,
+        "dimension_units": 3,
+        "fab_line_width": 0.1,
+        "fab_text_size_h": 1.0,
+        "fab_text_size_v": 1.0,
+        "fab_text_thickness": 0.15,
+        "other_line_width": 0.1,
+        "other_text_size_h": 1.0,
+        "other_text_size_v": 1.0,
+        "other_text_thickness": 0.15,
+        "silk_line_width": 0.15,
+        "silk_text_size_h": 1.0,
+        "silk_text_size_v": 1.0,
+        "silk_text_thickness": 0.15,
+        "zones": {
+          "min_clearance": 0.5
+        }
+      },
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
+      "drc_exclusions": [],
+      "meta": {
+        "version": 2
+      },
+      "rule_severities": {
+        "annular_width": "error",
+        "clearance": "error",
+        "copper_edge_clearance": "error",
+        "creepage": "error",
+        "drill_out_of_range": "error",
+        "hole_clearance": "error",
+        "hole_to_hole": "error",
+        "invalid_outline": "error",
+        "shorting_items": "error",
+        "solder_mask_bridge": "error",
+        "track_width": "error",
+        "unconnected_items": "error",
+        "unresolved_variable": "error",
+        "via_dangling": "warning"
+      },
+      "rules": {
+        "max_error": 0.005,
+        "min_clearance": 0.2,
+        "min_connection": 0.0,
+        "min_copper_edge_clearance": 0.5,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_resolved_spokes": 2,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.08,
+        "min_through_hole_diameter": 0.3,
+        "min_track_width": 0.2,
+        "min_via_annular_width": 0.1,
+        "min_via_diameter": 0.5,
+        "solder_mask_clearance": 0.0,
+        "solder_mask_min_width": 0.0,
+        "use_height_for_length_calcs": true
+      },
+      "track_widths": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        3.0
+      ],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.8,
+          "drill": 0.4
+        },
+        {
+          "diameter": 1.2,
+          "drill": 0.6
+        }
+      ]
+    },
+    "layer_pairs": [],
+    "viewports": []
+  },
+  "boards": [],
+  "cvpcb": {
+    "equivalence_files": []
+  },
+  "erc": {
+    "erc_exclusions": [],
+    "meta": {
+      "version": 0
+    },
+    "rule_severities": {
+      "bus_definition_conflict": "error",
+      "conflicting_netclasses": "error",
+      "duplicate_reference": "error",
+      "duplicate_sheet_names": "error",
+      "endpoint_off_grid": "warning",
+      "hier_label_mismatch": "error",
+      "label_dangling": "error",
+      "missing_power_pin": "error",
+      "pin_not_connected": "error",
+      "pin_not_driven": "error",
+      "power_pin_not_driven": "error",
+      "unannotated": "error",
+      "unresolved_variable": "error",
+      "wire_dangling": "error"
+    }
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "ac_power_supply.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.25,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.25,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "SELV_CONTROL",
+        "pcb_color": "rgba(0, 170, 255, 0.800)",
+        "priority": 10,
+        "schematic_color": "rgba(0, 170, 255, 0.800)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.5,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "GATE_DRIVE",
+        "pcb_color": "rgba(170, 85, 255, 0.800)",
+        "priority": 20,
+        "schematic_color": "rgba(170, 85, 255, 0.800)",
+        "track_width": 0.5,
+        "via_diameter": 1.0,
+        "via_drill": 0.5,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 2.0,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "HAZARDOUS_PRIMARY",
+        "pcb_color": "rgba(255, 0, 0, 0.800)",
+        "priority": 30,
+        "schematic_color": "rgba(255, 0, 0, 0.800)",
+        "track_width": 1.5,
+        "via_diameter": 1.2,
+        "via_drill": 0.6,
+        "wire_width": 8
+      },
+      {
+        "bus_width": 12,
+        "clearance": 2.0,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "HV_DC_BUS",
+        "pcb_color": "rgba(255, 85, 0, 0.800)",
+        "priority": 40,
+        "schematic_color": "rgba(255, 85, 0, 0.800)",
+        "track_width": 2.0,
+        "via_diameter": 1.2,
+        "via_drill": 0.6,
+        "wire_width": 8
+      },
+      {
+        "bus_width": 12,
+        "clearance": 2.0,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "ISOLATED_HV",
+        "pcb_color": "rgba(255, 170, 0, 0.800)",
+        "priority": 50,
+        "schematic_color": "rgba(255, 170, 0, 0.800)",
+        "track_width": 2.0,
+        "via_diameter": 1.2,
+        "via_drill": 0.6,
+        "wire_width": 8
+      },
+      {
+        "bus_width": 12,
+        "clearance": 2.0,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "AC_OUTPUT_POWER",
+        "pcb_color": "rgba(255, 0, 170, 0.800)",
+        "priority": 60,
+        "schematic_color": "rgba(255, 0, 170, 0.800)",
+        "track_width": 3.0,
+        "via_diameter": 1.2,
+        "via_drill": 0.6,
+        "wire_width": 8
+      },
+      {
+        "bus_width": 12,
+        "clearance": 1.0,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "PROTECTIVE_EARTH",
+        "pcb_color": "rgba(0, 170, 0, 0.800)",
+        "priority": 70,
+        "schematic_color": "rgba(0, 170, 0, 0.800)",
+        "track_width": 3.0,
+        "via_diameter": 1.2,
+        "via_drill": 0.6,
+        "wire_width": 8
+      }
+    ],
+    "meta": {
+      "version": 4
+    },
+    "net_colors": null,
+    "netclass_assignments": null,
+    "netclass_patterns": [
+      {
+        "netclass": "HAZARDOUS_PRIMARY",
+        "pattern": "PRI_*"
+      },
+      {
+        "netclass": "HV_DC_BUS",
+        "pattern": "BUS_*"
+      },
+      {
+        "netclass": "ISOLATED_HV",
+        "pattern": "ISOHV_*"
+      },
+      {
+        "netclass": "AC_OUTPUT_POWER",
+        "pattern": "OUT_*"
+      },
+      {
+        "netclass": "SELV_CONTROL",
+        "pattern": "SELV_*"
+      },
+      {
+        "netclass": "PROTECTIVE_EARTH",
+        "pattern": "PE_*"
+      }
+    ]
+  },
+  "pcbnew": {
+    "last_paths": {
+      "gencad": "",
+      "idf": "",
+      "netlist": "",
+      "plot": "",
+      "pos_files": "",
+      "specctra_dsn": "",
+      "step": "",
+      "svg": "",
+      "vrml": ""
+    },
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "bom_export_filename": "${PROJECTNAME}.csv",
+    "connection_grid_size": 50.0,
+    "meta": {
+      "version": 1
+    },
+    "plot_directory": ""
+  },
+  "sheets": [
+    [
+      "e3517fee-8024-456a-a98c-7a53d19e3d45",
+      "Root"
+    ]
+  ],
+  "text_variables": {
+    "PROJECT_STATUS": "DO NOT FABRICATE",
+    "PROVISIONAL_ISOLATION_CLEARANCE": "8mm",
+    "PROVISIONAL_ISOLATION_CREEPAGE": "8mm"
+  }
+}

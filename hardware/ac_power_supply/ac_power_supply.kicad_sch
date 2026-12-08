@@ -1,0 +1,257 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "e3517fee-8024-456a-a98c-7a53d19e3d45")
+	(paper "A3")
+	(title_block
+		(title "Programmable AC Power Supply - System Architecture")
+		(date "2026-12-08")
+		(rev "0.1-DRAFT")
+		(company "Personal project - not company work")
+		(comment 1 "DO NOT FABRICATE / DO NOT ENERGIZE")
+		(comment 2 "Requirements and architecture skeleton only")
+	)
+	(lib_symbols)
+	(text_box "ARCHITECTURE SKELETON - NOT A CIRCUIT DESIGN\nCandidate flow: AC input -> protection/EMI -> PFC/DC link -> isolated DC/DC -> SPWM inverter/filter -> output protection.\nAll ratings, isolation, protection, thermal behavior, and interfaces require quantitative review before detailed implementation."
+		(exclude_from_sim no)
+		(at 20 15 0)
+		(size 360 18)
+		(stroke (width 0) (type default))
+		(fill (type none))
+		(effects
+			(font (size 2 2) (thickness 0.35) (bold yes))
+			(justify left top)
+		)
+		(uuid "a1227349-0d59-4d0b-94de-f9c889453124")
+	)
+	(sheet
+		(at 20 45)
+		(size 75 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.3) (type solid))
+		(fill (color 255 220 220 0.2500))
+		(uuid "049f1b1c-957d-4e78-81de-9ec718fda8f5")
+		(property "Sheetname" "01 Input Protection & EMI"
+			(at 20 44.2375 0)
+			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "sheets/01_input_protection_emi.kicad_sch"
+			(at 20 80.6475 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances
+			(project "ac_power_supply"
+				(path "/e3517fee-8024-456a-a98c-7a53d19e3d45" (page "2"))
+			)
+		)
+	)
+	(sheet
+		(at 110 45)
+		(size 75 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.3) (type solid))
+		(fill (color 255 230 200 0.2500))
+		(uuid "589c7d2d-406c-400e-84d2-6f0a87247e9f")
+		(property "Sheetname" "02 PFC & DC Link"
+			(at 110 44.2375 0)
+			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "sheets/02_pfc_dc_link.kicad_sch"
+			(at 110 80.6475 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances
+			(project "ac_power_supply"
+				(path "/e3517fee-8024-456a-a98c-7a53d19e3d45" (page "3"))
+			)
+		)
+	)
+	(sheet
+		(at 200 45)
+		(size 75 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.3) (type solid))
+		(fill (color 255 245 190 0.2500))
+		(uuid "3e63d86b-121f-4b85-860f-a8829266dc86")
+		(property "Sheetname" "03 Isolated DC/DC"
+			(at 200 44.2375 0)
+			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "sheets/03_isolated_dc_dc.kicad_sch"
+			(at 200 80.6475 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances
+			(project "ac_power_supply"
+				(path "/e3517fee-8024-456a-a98c-7a53d19e3d45" (page "4"))
+			)
+		)
+	)
+	(sheet
+		(at 20 110)
+		(size 75 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.3) (type solid))
+		(fill (color 255 220 245 0.2500))
+		(uuid "0e1f5ebb-22bb-493d-a879-9a564fa645e8")
+		(property "Sheetname" "04 Inverter & Output Filter"
+			(at 20 109.2375 0)
+			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "sheets/04_inverter_output_filter.kicad_sch"
+			(at 20 145.6475 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances
+			(project "ac_power_supply"
+				(path "/e3517fee-8024-456a-a98c-7a53d19e3d45" (page "5"))
+			)
+		)
+	)
+	(sheet
+		(at 110 110)
+		(size 75 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.3) (type solid))
+		(fill (color 255 210 230 0.2500))
+		(uuid "411704f0-4086-496c-8848-38f09194da4f")
+		(property "Sheetname" "05 Output Protection"
+			(at 110 109.2375 0)
+			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "sheets/05_output_protection.kicad_sch"
+			(at 110 145.6475 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances
+			(project "ac_power_supply"
+				(path "/e3517fee-8024-456a-a98c-7a53d19e3d45" (page "6"))
+			)
+		)
+	)
+	(sheet
+		(at 200 110)
+		(size 75 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.3) (type solid))
+		(fill (color 210 235 255 0.2500))
+		(uuid "de1d51fa-112d-4d51-b004-5c46874c7846")
+		(property "Sheetname" "06 Measurement & Fast Trips"
+			(at 200 109.2375 0)
+			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "sheets/06_measurement_protection.kicad_sch"
+			(at 200 145.6475 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances
+			(project "ac_power_supply"
+				(path "/e3517fee-8024-456a-a98c-7a53d19e3d45" (page "7"))
+			)
+		)
+	)
+	(sheet
+		(at 20 175)
+		(size 75 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.3) (type solid))
+		(fill (color 210 230 255 0.2500))
+		(uuid "899ef323-5c38-4006-8bd1-f969c1204b38")
+		(property "Sheetname" "07 Control & Communications"
+			(at 20 174.2375 0)
+			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "sheets/07_control_comms.kicad_sch"
+			(at 20 210.6475 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances
+			(project "ac_power_supply"
+				(path "/e3517fee-8024-456a-a98c-7a53d19e3d45" (page "8"))
+			)
+		)
+	)
+	(sheet
+		(at 110 175)
+		(size 75 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.3) (type solid))
+		(fill (color 220 255 220 0.2500))
+		(uuid "a176f41f-f105-459e-9766-08bbb1bcdd23")
+		(property "Sheetname" "08 Auxiliary Power"
+			(at 110 174.2375 0)
+			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "sheets/08_aux_power.kicad_sch"
+			(at 110 210.6475 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances
+			(project "ac_power_supply"
+				(path "/e3517fee-8024-456a-a98c-7a53d19e3d45" (page "9"))
+			)
+		)
+	)
+	(sheet
+		(at 200 175)
+		(size 75 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.3) (type solid))
+		(fill (color 225 245 225 0.2500))
+		(uuid "c762c77b-45a9-415d-a206-a52d040fb49a")
+		(property "Sheetname" "09 Front Panel & Interlock"
+			(at 200 174.2375 0)
+			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "sheets/09_front_panel_interlock.kicad_sch"
+			(at 200 210.6475 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances
+			(project "ac_power_supply"
+				(path "/e3517fee-8024-456a-a98c-7a53d19e3d45" (page "10"))
+			)
+		)
+	)
+	(text_box "Architecture owners: Codex controls requirements, interfaces, safety gates, and work packages.\nDetailed circuits are implemented by Claude Code only from approved WP-xxxx files.\nSee docs/ARCHITECTURE.md and docs/INTERFACE_CONTROL.md before editing a child sheet."
+		(exclude_from_sim no)
+		(at 292 45 0)
+		(size 95 100)
+		(stroke (width 0.2) (type default))
+		(fill (type none))
+		(effects (font (size 1.5 1.5)) (justify left top))
+		(uuid "bdd1e982-2747-4237-bb29-e90b1f3cec7e")
+	)
+	(sheet_instances
+		(path "/" (page "1"))
+	)
+	(embedded_fonts no)
+)
